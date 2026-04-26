@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>APEX FITNESS — Forge Your Legacy</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,700;1,300&display=swap" rel="stylesheet" />
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+</head>
+
+<body>
+
+
+    <div id="preloader" aria-hidden="true">
+        <div class="preloader-inner">
+            <span class="preloader-logo">APEX</span>
+            <div class="preloader-bar">
+                <div class="preloader-fill"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <header id="navbar">
+        <nav class="nav-container">
+            <a href="#hero" class="nav-logo">APE<span>X</span></a>
+
+            <!-- Desktop Links -->
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#about">About</a></li>
+                <li><a href="#facilities">Facilities</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#plans">Plans</a></li>
+                <li><a href="#testimonials">Reviews</a></li>
+                <li><a href="#bmi">BMI</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <div class="nav-actions">
+                <!-- Dark/Light Toggle -->
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+          <i class="fa-solid fa-sun" id="themeIcon"></i>
+        </button>
+                <a href="#plans" class="btn btn-sm">Join Now</a>
+                <!-- Hamburger -->
+                <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ░░ HERO ░░ -->
+    <section id="hero">
+        <div class="hero-media">
+            <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=1600&q=80" alt="Gym floor with equipment" loading="eager" class="hero-bg" />
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="hero-eyebrow">Est. 2018 — Chennai's #1 Fitness Hub</p>
+            <h1 class="hero-headline">
+                <span class="line">FORGE</span>
+                <span class="line accent">YOUR</span>
+                <span class="line">LEGACY</span>
+            </h1>
+            <p class="hero-sub">Elite training. Expert coaches. Relentless results.</p>
+            <div class="hero-cta">
+                <a href="#plans" class="btn btn-primary">Join Now <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#about" class="btn btn-ghost">Explore <i class="fa-solid fa-chevron-down"></i></a>
+            </div>
+        </div>
+        <div class="hero-stats">
+            <div class="stat-item"><span class="counter" data-target="4200">0</span><span class="stat-label">Members</span></div>
+            <div class="stat-item"><span class="counter" data-target="28">0</span><span class="stat-label">Expert Trainers</span></div>
+            <div class="stat-item"><span class="counter" data-target="15">0</span><span class="stat-label">Programs</span></div>
+            <div class="stat-item"><span class="counter" data-target="97">0</span><span class="stat-label">% Satisfaction</span></div>
+        </div>
+    </section>
+
+    <!-- ░░ ABOUT ░░ -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="about-grid">
+                <!-- Images collage -->
+                <div class="about-images" data-animate>
+                    <img src="https://images.unsplash.com/photo-1571019614242-c5c5dee9f50b?w=600&q=80" alt="Trainer coaching athlete" loading="lazy" class="about-img about-img-main" />
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=400&q=80" alt="Weight training" loading="lazy" class="about-img about-img-secondary" />
+                    <div class="about-badge">
+                        <span class="about-badge-num">6+</span>
+                        <span class="about-badge-text">Years of Excellence</span>
+                    </div>
+                </div>
+
+                <!-- Text -->
+                <div class="about-text" data-animate>
+                    <p class="section-eyebrow">Who We Are</p>
+                    <h2 class="section-title">More Than a Gym.<br/>A Movement.</h2>
+                    <p class="about-desc">
+                        APEX Fitness was built on one belief: every body is capable of extraordinary things. Our state-of-the-art facility is designed to push limits, crush plateaus, and build athletes — from first-timers to competitors.
+                    </p>
+                    <div class="about-pillars">
+                        <div class="pillar"><i class="fa-solid fa-bolt"></i><span>High-Intensity Culture</span></div>
+                        <div class="pillar"><i class="fa-solid fa-users"></i><span>Community-Driven</span></div>
+                        <div class="pillar"><i class="fa-solid fa-medal"></i><span>Results-Focused</span></div>
+                    </div>
+
+                    <!-- Trainers -->
+                    <h3 class="about-trainers-heading">Meet the Coaches</h3>
+                    <div class="trainers-row">
+                        <div class="trainer-card">
+                            <img src="https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=200&q=80" alt="Arjun Mehta" loading="lazy" />
+                            <div>
+                                <strong>Arjun Mehta</strong>
+                                <small>Strength & Conditioning</small>
+                            </div>
+                        </div>
+                        <div class="trainer-card">
+                            <img src="https://images.unsplash.com/photo-1548690312-e3b507d8c110?w=200&q=80" alt="Priya Nair" loading="lazy" />
+                            <div>
+                                <strong>Priya Nair</strong>
+                                <small>Yoga & Mobility</small>
+                            </div>
+                        </div>
+                        <div class="trainer-card">
+                            <img src="https://images.unsplash.com/photo-1553456558-aff63285bdd1?w=200&q=80" alt="Dev Kapoor" loading="lazy" />
+                            <div>
+                                <strong>Dev Kapoor</strong>
+                                <small>HIIT & Cardio</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░ FACILITIES ░░ -->
+    <section id="facilities" class="section section-alt">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <p class="section-eyebrow">What We Offer</p>
+                <h2 class="section-title">World-Class Facilities</h2>
+            </div>
+            <div class="facilities-grid">
+                <article class="facility-card" data-animate>
+                    <div class="facility-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600&q=80" alt="Weight Training Floor" loading="lazy" />
+                    </div>
+                    <div class="facility-info">
+                        <i class="fa-solid fa-dumbbell facility-icon"></i>
+                        <h3>Weight Floor</h3>
+                        <p>Over 200 pieces of premium free-weight & machine equipment across 8,000 sq ft.</p>
+                    </div>
+                </article>
+                <article class="facility-card" data-animate>
+                    <div class="facility-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?w=600&q=80" alt="Cardio Zone" loading="lazy" />
+                    </div>
+                    <div class="facility-info">
+                        <i class="fa-solid fa-heart-pulse facility-icon"></i>
+                        <h3>Cardio Zone</h3>
+                        <p>Treadmills, rowers, assault bikes, and stair climbers with personal screens.</p>
+                    </div>
+                </article>
+                <article class="facility-card" data-animate>
+                    <div class="facility-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1545389336-cf090694435e?w=600&q=80" alt="Yoga Studio" loading="lazy" />
+                    </div>
+                    <div class="facility-info">
+                        <i class="fa-solid fa-spa facility-icon"></i>
+                        <h3>Yoga Studio</h3>
+                        <p>Serene, climate-controlled space for yoga, pilates, and meditation classes.</p>
+                    </div>
+                </article>
+                <article class="facility-card" data-animate>
+                    <div class="facility-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1576678927484-cc907957088c?w=600&q=80" alt="Functional Training" loading="lazy" />
+                    </div>
+                    <div class="facility-info">
+                        <i class="fa-solid fa-person-running facility-icon"></i>
+                        <h3>Functional Zone</h3>
+                        <p>Turf, sleds, battle ropes, and rig for athletic performance work.</p>
+                    </div>
+                </article>
+                <article class="facility-card" data-animate>
+                    <div class="facility-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1622979135225-d2ba269cf1ac?w=600&q=80" alt="Recovery Lounge" loading="lazy" />
+                    </div>
+                    <div class="facility-info">
+                        <i class="fa-solid fa-snowflake facility-icon"></i>
+                        <h3>Recovery Lounge</h3>
+                        <p>Cold plunge, infrared sauna, and massage guns for accelerated recovery.</p>
+                    </div>
+                </article>
+                <article class="facility-card" data-animate>
+                    <div class="facility-img-wrap">
+                        <img src="https://images.unsplash.com/photo-1593079831268-3381b0db4a77?w=600&q=80" alt="Nutrition Bar" loading="lazy" />
+                    </div>
+                    <div class="facility-info">
+                        <i class="fa-solid fa-blender facility-icon"></i>
+                        <h3>Fuel Bar</h3>
+                        <p>In-house nutrition bar with protein shakes, smoothies, and supplements.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░ SERVICES ░░ -->
+    <section id="services" class="section">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <p class="section-eyebrow">Programs</p>
+                <h2 class="section-title">Train Your Way</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-item" data-animate>
+                    <div class="service-num">01</div>
+                    <i class="fa-solid fa-user-tie service-icon"></i>
+                    <h3>Personal Training</h3>
+                    <p>1-on-1 sessions tailored to your body, goals, and schedule.</p>
+                </div>
+                <div class="service-item" data-animate>
+                    <div class="service-num">02</div>
+                    <i class="fa-solid fa-fire service-icon"></i>
+                    <h3>HIIT Classes</h3>
+                    <p>High-intensity group sessions designed to torch fat and build endurance.</p>
+                </div>
+                <div class="service-item" data-animate>
+                    <div class="service-num">03</div>
+                    <i class="fa-solid fa-spa service-icon"></i>
+                    <h3>Yoga & Mindfulness</h3>
+                    <p>Restore balance, flexibility, and mental clarity through expert-led yoga.</p>
+                </div>
+                <div class="service-item" data-animate>
+                    <div class="service-num">04</div>
+                    <i class="fa-solid fa-trophy service-icon"></i>
+                    <h3>Athletic Conditioning</h3>
+                    <p>Sport-specific training for athletes looking to gain competitive edge.</p>
+                </div>
+                <div class="service-item" data-animate>
+                    <div class="service-num">05</div>
+                    <i class="fa-solid fa-apple-whole service-icon"></i>
+                    <h3>Nutrition Coaching</h3>
+                    <p>Personalized meal plans and macro guidance aligned with your training.</p>
+                </div>
+                <div class="service-item" data-animate>
+                    <div class="service-num">06</div>
+                    <i class="fa-solid fa-weight-scale service-icon"></i>
+                    <h3>Body Transformation</h3>
+                    <p>12-week structured programs combining training, diet, and accountability.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░ MEMBERSHIP PLANS ░░ -->
+    <section id="plans" class="section section-alt">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <p class="section-eyebrow">Membership</p>
+                <h2 class="section-title">Pick Your Plan</h2>
+            </div>
+            <div class="plans-grid">
+                <!-- Basic -->
+                <div class="plan-card" data-animate>
+                    <div class="plan-top">
+                        <span class="plan-tier">Basic</span>
+                        <div class="plan-price"><sup>₹</sup>1,499<sub>/mo</sub></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i>Gym Floor Access</li>
+                        <li><i class="fa-solid fa-check"></i>Cardio Zone</li>
+                        <li><i class="fa-solid fa-check"></i>Locker Room</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i>Group Classes</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i>Personal Trainer</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i>Recovery Lounge</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+                <!-- Standard (featured) -->
+                <div class="plan-card plan-featured" data-animate>
+                    <div class="plan-badge">Most Popular</div>
+                    <div class="plan-top">
+                        <span class="plan-tier">Standard</span>
+                        <div class="plan-price"><sup>₹</sup>2,999<sub>/mo</sub></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i>Gym Floor Access</li>
+                        <li><i class="fa-solid fa-check"></i>Cardio Zone</li>
+                        <li><i class="fa-solid fa-check"></i>Locker Room</li>
+                        <li><i class="fa-solid fa-check"></i>All Group Classes</li>
+                        <li><i class="fa-solid fa-check"></i>2 PT Sessions/mo</li>
+                        <li class="disabled"><i class="fa-solid fa-xmark"></i>Recovery Lounge</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-primary">Get Started</a>
+                </div>
+                <!-- Premium -->
+                <div class="plan-card" data-animate>
+                    <div class="plan-top">
+                        <span class="plan-tier">Premium</span>
+                        <div class="plan-price"><sup>₹</sup>4,999<sub>/mo</sub></div>
+                    </div>
+                    <ul class="plan-features">
+                        <li><i class="fa-solid fa-check"></i>Gym Floor Access</li>
+                        <li><i class="fa-solid fa-check"></i>Cardio Zone</li>
+                        <li><i class="fa-solid fa-check"></i>Locker Room</li>
+                        <li><i class="fa-solid fa-check"></i>All Group Classes</li>
+                        <li><i class="fa-solid fa-check"></i>Unlimited PT Sessions</li>
+                        <li><i class="fa-solid fa-check"></i>Recovery Lounge</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline">Get Started</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░ TESTIMONIALS ░░ -->
+    <section id="testimonials" class="section">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <p class="section-eyebrow">Real Stories</p>
+                <h2 class="section-title">Members Speak</h2>
+            </div>
+            <div class="testimonial-wrapper" data-animate>
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-slide active">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <blockquote>"APEX completely transformed how I see fitness. In 6 months I lost 18 kg and gained the confidence I never thought I'd have. The coaches genuinely care."</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&q=80" alt="Rohit S." loading="lazy" />
+                            <div><strong>Rohit Sharma</strong><small>Lost 18 kg in 6 months</small></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <blockquote>"Best gym I've ever been to. The yoga and recovery lounge are incredible. I recover faster and feel stronger than I did in my 20s — and I'm 41!"</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&q=80" alt="Kavya M." loading="lazy" />
+                            <div><strong>Kavya Menon</strong><small>Premium Member, 2 years</small></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+                        <blockquote>"The HIIT classes are next level. Arjun pushed me to limits I didn't know I had. Went from struggling with 5 push-ups to doing 50. This place is special."</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100&q=80" alt="Kiran T." loading="lazy" />
+                            <div><strong>Kiran Thambi</strong><small>HIIT & Strength, 1 year</small></div>
+                        </div>
+                    </div>
+                    <div class="testimonial-slide">
+                        <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i></div>
+                        <blockquote>"The nutrition coaching changed my relationship with food. Priya's approach is science-backed and practical — I never felt deprived. Down 12 kg and thriving."</blockquote>
+                        <div class="testimonial-author">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=100&q=80" alt="Ananya R." loading="lazy" />
+                            <div><strong>Ananya Reddy</strong><small>Nutrition + Training, 8 months</small></div>
+                        </div>
+                    </div>
+                </div>
+                <!-- Controls -->
+                <div class="testimonial-controls">
+                    <button class="testi-btn" id="testiPrev" aria-label="Previous"><i class="fa-solid fa-chevron-left"></i></button>
+                    <div class="testi-dots" id="testiDots"></div>
+                    <button class="testi-btn" id="testiNext" aria-label="Next"><i class="fa-solid fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░ BMI CALCULATOR ░░ -->
+    <section id="bmi" class="section section-alt">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <p class="section-eyebrow">Health Check</p>
+                <h2 class="section-title">BMI Calculator</h2>
+            </div>
+            <div class="bmi-wrapper" data-animate>
+                <div class="bmi-form-side">
+                    <div class="bmi-unit-toggle">
+                        <button class="unit-btn active" data-unit="metric">Metric (kg/cm)</button>
+                        <button class="unit-btn" data-unit="imperial">Imperial (lbs/in)</button>
+                    </div>
+                    <div class="bmi-inputs">
+                        <div class="bmi-field">
+                            <label for="bmiHeight">Height</label>
+                            <input type="number" id="bmiHeight" placeholder="e.g. 170" min="50" max="300" />
+                            <span class="bmi-unit-label" id="heightUnit">cm</span>
+                        </div>
+                        <div class="bmi-field">
+                            <label for="bmiWeight">Weight</label>
+                            <input type="number" id="bmiWeight" placeholder="e.g. 70" min="20" max="500" />
+                            <span class="bmi-unit-label" id="weightUnit">kg</span>
+                        </div>
+                        <div class="bmi-field">
+                            <label for="bmiAge">Age</label>
+                            <input type="number" id="bmiAge" placeholder="e.g. 25" min="10" max="100" />
+                            <span class="bmi-unit-label">yrs</span>
+                        </div>
+                    </div>
+                    <button class="btn btn-primary bmi-calc-btn" id="calcBmi">Calculate BMI</button>
+                </div>
+                <div class="bmi-result-side" id="bmiResult">
+                    <div class="bmi-gauge-wrap">
+                        <svg class="bmi-gauge" viewBox="0 0 200 110" aria-hidden="true">
+              <!-- Track arc -->
+              <path d="M 20 100 A 80 80 0 0 1 180 100" fill="none" stroke="var(--gauge-track)" stroke-width="14" stroke-linecap="round"/>
+              <!-- Colour segments -->
+              <path class="gauge-seg seg-under" d="M 20 100 A 80 80 0 0 1 60 34" fill="none" stroke="#4fc3f7" stroke-width="14" stroke-linecap="round"/>
+              <path class="gauge-seg seg-normal" d="M 60 34 A 80 80 0 0 1 120 20" fill="none" stroke="#66bb6a" stroke-width="14" stroke-linecap="round"/>
+              <path class="gauge-seg seg-over" d="M 120 20 A 80 80 0 0 1 162 44" fill="none" stroke="#ffa726" stroke-width="14" stroke-linecap="round"/>
+              <path class="gauge-seg seg-obese" d="M 162 44 A 80 80 0 0 1 180 100" fill="none" stroke="#ef5350" stroke-width="14" stroke-linecap="round"/>
+              <!-- Needle -->
+              <line class="bmi-needle" id="bmiNeedle" x1="100" y1="100" x2="100" y2="30" stroke="var(--text-primary)" stroke-width="3" stroke-linecap="round" transform="rotate(0 100 100)"/>
+              <circle cx="100" cy="100" r="6" fill="var(--accent)"/>
+              <!-- BMI Value -->
+              <text id="bmiValue" x="100" y="85" text-anchor="middle" font-size="22" font-weight="700" fill="var(--text-primary)">—</text>
+            </svg>
+                        <p class="bmi-category" id="bmiCategory">Enter your details</p>
+                    </div>
+                    <div class="bmi-legend">
+                        <span class="leg-item"><span class="leg-dot" style="background:#4fc3f7"></span>Underweight (&lt;18.5)</span>
+                        <span class="leg-item"><span class="leg-dot" style="background:#66bb6a"></span>Normal (18.5–24.9)</span>
+                        <span class="leg-item"><span class="leg-dot" style="background:#ffa726"></span>Overweight (25–29.9)</span>
+                        <span class="leg-item"><span class="leg-dot" style="background:#ef5350"></span>Obese (≥30)</span>
+                    </div>
+                    <p class="bmi-tip" id="bmiTip"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░ CONTACT ░░ -->
+    <section id="contact" class="section">
+        <div class="container">
+            <div class="section-header" data-animate>
+                <p class="section-eyebrow">Get In Touch</p>
+                <h2 class="section-title">Start Your Journey</h2>
+            </div>
+            <div class="contact-grid">
+                <!-- Form -->
+                <form class="contact-form" id="contactForm" novalidate data-animate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="cName">Full Name</label>
+                            <input type="text" id="cName" name="name" placeholder="Arjun Kumar" autocomplete="name" />
+                            <span class="form-error" id="cNameErr"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="cEmail">Email Address</label>
+                            <input type="email" id="cEmail" name="email" placeholder="arjun@example.com" autocomplete="email" />
+                            <span class="form-error" id="cEmailErr"></span>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="cPhone">Phone (optional)</label>
+                        <input type="tel" id="cPhone" name="phone" placeholder="+91 98765 43210" autocomplete="tel" />
+                    </div>
+                    <div class="form-group">
+                        <label for="cInterest">I'm Interested In</label>
+                        <select id="cInterest" name="interest">
+              <option value="">Select a program…</option>
+              <option>Personal Training</option>
+              <option>HIIT Classes</option>
+              <option>Yoga & Mindfulness</option>
+              <option>Nutrition Coaching</option>
+              <option>Membership Plans</option>
+            </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="cMsg">Message</label>
+                        <textarea id="cMsg" name="message" rows="4" placeholder="Tell us about your goals…"></textarea>
+                        <span class="form-error" id="cMsgErr"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary full-btn">
+            Send Message <i class="fa-solid fa-paper-plane"></i>
+          </button>
+                    <div class="form-success" id="formSuccess" aria-live="polite"></div>
+                </form>
+
+                <!-- Map + Info -->
+                <div class="contact-info" data-animate>
+                    <div class="contact-detail"><i class="fa-solid fa-location-dot"></i>
+                        <div><strong>Find Us</strong>
+                            <p>42 Fitness Avenue, Anna Nagar, Chennai — 600 040</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail"><i class="fa-solid fa-phone"></i>
+                        <div><strong>Call Us</strong>
+                            <p>+91 44 2345 6789</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail"><i class="fa-solid fa-envelope"></i>
+                        <div><strong>Email Us</strong>
+                            <p>hello@apexfitness.in</p>
+                        </div>
+                    </div>
+                    <div class="contact-detail"><i class="fa-solid fa-clock"></i>
+                        <div><strong>Hours</strong>
+                            <p>Mon–Fri: 5am–11pm<br/>Sat–Sun: 6am–9pm</p>
+                        </div>
+                    </div>
+                    <!-- Google Maps embed -->
+                    <div class="map-embed">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3886.2783!2d80.2088!3d13.0850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTPCsDA1JzA2LjAiTiA4MMKwMTInMzEuNyJF!5e0!3m2!1sen!2sin!4v1" width="100%" height="220" style="border:0"
+                            allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="APEX Fitness Location">
+            </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ░░ FOOTER ░░ -->
+    <footer id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#hero" class="nav-logo">APE<span>X</span></a>
+                    <p>Forging champions since 2018. Chennai's most elite fitness destination.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                        <a href="#" aria-label="Twitter/X"><i class="fa-brands fa-x-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#facilities">Facilities</a></li>
+                        <li><a href="#services">Services</a></li>
+                        <li><a href="#plans">Membership</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Programs</h4>
+                    <ul>
+                        <li><a href="#services">Personal Training</a></li>
+                        <li><a href="#services">HIIT Classes</a></li>
+                        <li><a href="#services">Yoga</a></li>
+                        <li><a href="#services">Nutrition</a></li>
+                        <li><a href="#services">Athletic Conditioning</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms of Use</a></li>
+                        <li><a href="#">Refund Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2025 APEX Fitness. All rights reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart"></i> in Chennai</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ░░ STICKY CTA ░░ -->
+    <a href="#plans" class="sticky-cta" id="stickyCta" aria-label="Join Now">
+        <i class="fa-solid fa-bolt"></i> Join Now
+    </a>
+
+    <!-- ░░ SCROLL TO TOP ░░ -->
+    <button class="scroll-top" id="scrollTop" aria-label="Scroll to top">
+    <i class="fa-solid fa-chevron-up"></i>
+  </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
